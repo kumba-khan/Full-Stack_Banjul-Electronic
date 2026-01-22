@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Banjul Electronics - UI Demo</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .demo-container { max-width: 800px; margin: 50px auto; padding: 20px; }
+    .demo-header { text-align: center; margin-bottom: 40px; }
+    .demo-header h1 { color: var(--color-primary); margin-bottom: 10px; }
+    .demo-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .demo-section { background: var(--bg-white); padding: 20px; border-radius: var(--border-radius); box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    .demo-section h3 { margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid var(--color-primary); }
+    .demo-section ul { list-style: none; }
+    .demo-section li { margin-bottom: 8px; }
+    .demo-section a { display: block; padding: 8px 12px; background: var(--bg-body); border-radius: 4px; transition: background 0.2s; }
+    .demo-section a:hover { background: var(--color-primary); color: white; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="demo-container">
+    <div class="demo-header">
+      <h1>Banjul Electronics CMS</h1>
+      <p>UI Demo - BDP Part 1 Final Project</p>
+      <p class="text-secondary">Click any link below to preview the page</p>
+    </div>
+
+    <div class="demo-links">
+      <div class="demo-section">
+        <h3>Authentication</h3>
+        <ul>
+          <li><a href="login.html">Login Page</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+      </div>
+
+      <div class="demo-section">
+        <h3>Products</h3>
+        <ul>
+          <li><a href="products-list.html">Products List</a></li>
+          <li><a href="products-create.html">Add Product</a></li>
+          <li><a href="products-show.html">Product Details</a></li>
+          <li><a href="products-edit.html">Edit Product</a></li>
+        </ul>
+      </div>
+
+      <div class="demo-section">
+        <h3>Categories</h3>
+        <ul>
+          <li><a href="categories-list.html">Categories List</a></li>
+          <li><a href="categories-create.html">Add Category</a></li>
+          <li><a href="categories-edit.html">Edit Category</a></li>
+        </ul>
+      </div>
+
+      <div class="demo-section">
+        <h3>Orders</h3>
+        <ul>
+          <li><a href="orders-list.html">Orders List</a></li>
+          <li><a href="orders-create.html">Create Order</a></li>
+          <li><a href="orders-show.html">Order Details</a></li>
+        </ul>
+      </div>
+
+      <div class="demo-section">
+        <h3>Inventory</h3>
+        <ul>
+          <li><a href="inventory-adjust.html">Adjust Stock</a></li>
+          <li><a href="inventory-low-stock.html">Low Stock Report</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

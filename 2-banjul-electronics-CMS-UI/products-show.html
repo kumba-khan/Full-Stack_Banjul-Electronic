@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samsung 55" Smart TV - Banjul Electronics</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .product-details { display: grid; gap: 0.5rem; }
+    .detail-row { display: flex; gap: 1rem; }
+    .detail-label { font-weight: 600; min-width: 150px; color: var(--text-secondary); }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1 class="logo">Banjul</h1>
+        <span class="logo-subtitle">Electronics CMS</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item"><span class="nav-icon">📊</span> Dashboard</a>
+        <div class="nav-section">Products</div>
+        <a href="products-list.html" class="nav-item"><span class="nav-icon">📦</span> All Products</a>
+        <a href="products-create.html" class="nav-item"><span class="nav-icon">➕</span> Add Product</a>
+        <div class="nav-section">Categories</div>
+        <a href="categories-list.html" class="nav-item"><span class="nav-icon">🏷️</span> Categories</a>
+        <div class="nav-section">Orders</div>
+        <a href="orders-list.html" class="nav-item"><span class="nav-icon">🛒</span> All Orders</a>
+        <div class="nav-section">Inventory</div>
+        <a href="inventory-adjust.html" class="nav-item"><span class="nav-icon">📋</span> Adjust Stock</a>
+        <a href="inventory-low-stock.html" class="nav-item"><span class="nav-icon">⚠️</span> Low Stock</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="header">
+        <div class="header-left"><h2 class="page-title">Samsung 55" Smart TV</h2></div>
+        <div class="header-right">
+          <span class="user-name">admin@banjulelectronics.com</span>
+          <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+        </div>
+      </header>
+
+      <div class="content">
+        <div class="card">
+          <div class="card-header">
+            <h2>Samsung 55" Smart TV</h2>
+            <div class="flex gap-sm">
+              <a href="inventory-adjust.html" class="btn btn-primary">Adjust Stock</a>
+              <a href="#" class="btn btn-outline">Edit</a>
+              <a href="products-list.html" class="btn btn-outline">Back</a>
+            </div>
+          </div>
+
+          <div class="product-details mb-lg">
+            <div class="detail-row">
+              <span class="detail-label">SKU:</span>
+              <span>TV-SAM-55</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Category:</span>
+              <span>TVs & Monitors</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Price:</span>
+              <span><strong>D 45,000</strong></span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Stock Quantity:</span>
+              <span>8 <span class="badge badge-success">OK</span></span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Low Stock Threshold:</span>
+              <span>5</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Description:</span>
+              <span>55-inch 4K UHD Smart TV with HDR, built-in WiFi, and streaming apps. Crystal clear picture quality with Samsung's Tizen operating system.</span>
+            </div>
+          </div>
+
+          <h3 class="mb-md">Inventory History</h3>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Type</th>
+                  <th>Quantity</th>
+                  <th>Reason</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Jan 14, 2025</td>
+                  <td><span class="badge badge-success">Addition</span></td>
+                  <td>+10</td>
+                  <td>New shipment received</td>
+                </tr>
+                <tr>
+                  <td>Jan 12, 2025</td>
+                  <td><span class="badge badge-danger">Removal</span></td>
+                  <td>-2</td>
+                  <td>Order #ORD-2025-0120</td>
+                </tr>
+                <tr>
+                  <td>Jan 10, 2025</td>
+                  <td><span class="badge badge-danger">Removal</span></td>
+                  <td>-1</td>
+                  <td>Order #ORD-2025-0118</td>
+                </tr>
+                <tr>
+                  <td>Jan 5, 2025</td>
+                  <td><span class="badge badge-info">Adjustment</span></td>
+                  <td>-1</td>
+                  <td>Stock count correction</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <p class="text-center mt-md"><a href="index.html">← Back to Demo Index</a></p>
+      </div>
+
+      <footer class="footer">
+        <p>&copy; 2025 Banjul Electronics - BDP Part 1 Project</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

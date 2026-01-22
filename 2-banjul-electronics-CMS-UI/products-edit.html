@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Product - Banjul Electronics</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1 class="logo">Banjul</h1>
+        <span class="logo-subtitle">Electronics CMS</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item"><span class="nav-icon">📊</span> Dashboard</a>
+        <div class="nav-section">Products</div>
+        <a href="products-list.html" class="nav-item"><span class="nav-icon">📦</span> All Products</a>
+        <a href="products-create.html" class="nav-item"><span class="nav-icon">➕</span> Add Product</a>
+        <div class="nav-section">Categories</div>
+        <a href="categories-list.html" class="nav-item"><span class="nav-icon">🏷️</span> Categories</a>
+        <a href="categories-create.html" class="nav-item"><span class="nav-icon">➕</span> Add Category</a>
+        <div class="nav-section">Orders</div>
+        <a href="orders-list.html" class="nav-item"><span class="nav-icon">🛒</span> All Orders</a>
+        <a href="orders-create.html" class="nav-item"><span class="nav-icon">➕</span> New Order</a>
+        <div class="nav-section">Inventory</div>
+        <a href="inventory-adjust.html" class="nav-item"><span class="nav-icon">📋</span> Adjust Stock</a>
+        <a href="inventory-low-stock.html" class="nav-item"><span class="nav-icon">⚠️</span> Low Stock</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="header">
+        <div class="header-left"><h2 class="page-title">Edit Product</h2></div>
+        <div class="header-right">
+          <span class="user-name">admin@banjulelectronics.com</span>
+          <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+        </div>
+      </header>
+
+      <div class="content">
+        <div class="card">
+          <div class="card-header">
+            <h2>Edit Product: Samsung 55" Smart TV</h2>
+            <a href="products-show.html" class="btn btn-outline">Back to Product</a>
+          </div>
+
+          <form action="#">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Product Name *</label>
+                <input type="text" id="name" name="name" required value="Samsung 55&quot; Smart TV">
+              </div>
+              <div class="form-group">
+                <label for="sku">SKU *</label>
+                <input type="text" id="sku" name="sku" required value="TV-SAM-55">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="description">Description</label>
+              <textarea id="description" name="description" rows="3">55-inch 4K UHD Smart TV with built-in WiFi, HDR support, and voice control.</textarea>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="category">Category *</label>
+                <select id="category" name="category" required>
+                  <option value="">Select Category</option>
+                  <option value="1" selected>TVs & Monitors</option>
+                  <option value="2">Mobile Phones</option>
+                  <option value="3">Computers</option>
+                  <option value="4">Accessories</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="price">Price (GMD) *</label>
+                <input type="number" id="price" name="price" required min="0" value="45000">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="stockQuantity">Stock Quantity *</label>
+                <input type="number" id="stockQuantity" name="stockQuantity" required min="0" value="12">
+              </div>
+              <div class="form-group">
+                <label for="lowStockThreshold">Low Stock Threshold</label>
+                <input type="number" id="lowStockThreshold" name="lowStockThreshold" min="0" value="5">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="status">Status</label>
+              <select id="status" name="status">
+                <option value="active" selected>Active</option>
+                <option value="inactive">Inactive</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <button type="button" class="btn btn-primary" onclick="alert('Product updated! (Demo)')">Update Product</button>
+              <a href="products-show.html" class="btn btn-outline">Cancel</a>
+            </div>
+          </form>
+        </div>
+
+        <p class="text-center mt-md"><a href="index.html">← Back to Demo Index</a></p>
+      </div>
+
+      <footer class="footer">
+        <p>&copy; 2025 Banjul Electronics - BDP Part 1 Project</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

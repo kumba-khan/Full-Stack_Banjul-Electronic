@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Low Stock Report - Banjul Electronics</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <h1 class="logo">Banjul</h1>
+          <span class="logo-subtitle">Electronics CMS</span>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="dashboard.html" class="nav-item"
+            ><span class="nav-icon">📊</span> Dashboard</a
+          >
+          <div class="nav-section">Products</div>
+          <a href="products-list.html" class="nav-item"
+            ><span class="nav-icon">📦</span> All Products</a
+          >
+          <a href="products-create.html" class="nav-item"
+            ><span class="nav-icon">➕</span> Add Product</a
+          >
+          <div class="nav-section">Categories</div>
+          <a href="categories-list.html" class="nav-item"
+            ><span class="nav-icon">🏷️</span> Categories</a
+          >
+          <div class="nav-section">Orders</div>
+          <a href="orders-list.html" class="nav-item"
+            ><span class="nav-icon">🛒</span> All Orders</a
+          >
+          <div class="nav-section">Inventory</div>
+          <a href="inventory-adjust.html" class="nav-item"
+            ><span class="nav-icon">📋</span> Adjust Stock</a
+          >
+          <a href="inventory-low-stock.html" class="nav-item"
+            ><span class="nav-icon">⚠️</span> Low Stock</a
+          >
+        </nav>
+      </aside>
+
+      <main class="main-content">
+        <header class="header">
+          <div class="header-left">
+            <h2 class="page-title">Low Stock Report</h2>
+          </div>
+          <div class="header-right">
+            <span class="user-name">admin@banjulelectronics.com</span>
+            <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+          </div>
+        </header>
+
+        <div class="content">
+          <div class="card">
+            <div class="card-header">
+              <h2>Low Stock Report</h2>
+              <a href="products-list.html" class="btn btn-outline"
+                >Back to Products</a
+              >
+            </div>
+
+            <div class="alert alert-warning">
+              <strong>5 product(s)</strong> are below their low stock threshold.
+            </div>
+
+            <div class="table-container">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Product</th>
+                    <th>SKU</th>
+                    <th>Category</th>
+                    <th>Current Stock</th>
+                    <th>Threshold</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <a href="products-show.html"
+                        >Wireless Bluetooth Earbuds</a
+                      >
+                    </td>
+                    <td>ACC-BT-EAR</td>
+                    <td>Accessories</td>
+                    <td><span class="badge badge-danger">2</span></td>
+                    <td>5</td>
+                    <td>
+                      <a
+                        href="inventory-adjust.html"
+                        class="btn btn-sm btn-primary"
+                        >Restock</a
+                      >
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="products-show.html">iPhone 15 Pro 256GB</a>
+                    </td>
+                    <td>PH-IP15-256</td>
+                    <td>Mobile Phones</td>
+                    <td><span class="badge badge-danger">3</span></td>
+                    <td>5</td>
+                    <td>
+                      <a
+                        href="inventory-adjust.html"
+                        class="btn btn-sm btn-primary"
+                        >Restock</a
+                      >
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="products-show.html">USB-C Fast Charger 65W</a>
+                    </td>
+                    <td>ACC-USB-65</td>
+                    <td>Accessories</td>
+                    <td><span class="badge badge-danger">4</span></td>
+                    <td>10</td>
+                    <td>
+                      <a
+                        href="inventory-adjust.html"
+                        class="btn btn-sm btn-primary"
+                        >Restock</a
+                      >
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="products-show.html">Logitech Wireless Mouse</a>
+                    </td>
+                    <td>ACC-LOG-MSE</td>
+                    <td>Accessories</td>
+                    <td><span class="badge badge-danger">3</span></td>
+                    <td>5</td>
+                    <td>
+                      <a
+                        href="inventory-adjust.html"
+                        class="btn btn-sm btn-primary"
+                        >Restock</a
+                      >
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="products-show.html">Samsung Galaxy Buds Pro</a>
+                    </td>
+                    <td>ACC-SAM-BUD</td>
+                    <td>Accessories</td>
+                    <td><span class="badge badge-danger">2</span></td>
+                    <td>5</td>
+                    <td>
+                      <a
+                        href="inventory-adjust.html"
+                        class="btn btn-sm btn-primary"
+                        >Restock</a
+                      >
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <p class="text-center mt-md">
+            <a href="index.html">← Back to Demo Index</a>
+          </p>
+        </div>
+
+        <footer class="footer">
+          <p>&copy; 2025 Banjul Electronics - BDP Part 1 Project</p>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>

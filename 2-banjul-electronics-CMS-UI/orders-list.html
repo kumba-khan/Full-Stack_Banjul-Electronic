@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orders - Banjul Electronics</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1 class="logo">Banjul</h1>
+        <span class="logo-subtitle">Electronics CMS</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item"><span class="nav-icon">📊</span> Dashboard</a>
+        <div class="nav-section">Products</div>
+        <a href="products-list.html" class="nav-item"><span class="nav-icon">📦</span> All Products</a>
+        <a href="products-create.html" class="nav-item"><span class="nav-icon">➕</span> Add Product</a>
+        <div class="nav-section">Categories</div>
+        <a href="categories-list.html" class="nav-item"><span class="nav-icon">🏷️</span> Categories</a>
+        <div class="nav-section">Orders</div>
+        <a href="orders-list.html" class="nav-item"><span class="nav-icon">🛒</span> All Orders</a>
+        <div class="nav-section">Inventory</div>
+        <a href="inventory-adjust.html" class="nav-item"><span class="nav-icon">📋</span> Adjust Stock</a>
+        <a href="inventory-low-stock.html" class="nav-item"><span class="nav-icon">⚠️</span> Low Stock</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="header">
+        <div class="header-left"><h2 class="page-title">Orders</h2></div>
+        <div class="header-right">
+          <span class="user-name">admin@banjulelectronics.com</span>
+          <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+        </div>
+      </header>
+
+      <div class="content">
+        <div class="card">
+          <div class="card-header">
+            <h2>Orders</h2>
+            <a href="#" class="btn btn-primary">Create Order</a>
+          </div>
+
+          <form class="form-inline mb-md">
+            <div class="form-group">
+              <select>
+                <option value="">All Status</option>
+                <option value="pending">Pending</option>
+                <option value="processing">Processing</option>
+                <option value="delivered">Delivered</option>
+                <option value="cancelled">Cancelled</option>
+              </select>
+            </div>
+            <button type="button" class="btn btn-secondary">Filter</button>
+          </form>
+
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Order #</th>
+                  <th>Customer</th>
+                  <th>Phone</th>
+                  <th>Items</th>
+                  <th>Total</th>
+                  <th>Status</th>
+                  <th>Date</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><a href="orders-show.html">ORD-2025-0124</a></td>
+                  <td>Amadou Jallow</td>
+                  <td>7001234</td>
+                  <td>2</td>
+                  <td>D 45,000</td>
+                  <td><span class="badge badge-warning">pending</span></td>
+                  <td>Jan 14, 2025</td>
+                  <td><a href="orders-show.html" class="btn btn-sm btn-secondary">View</a></td>
+                </tr>
+                <tr>
+                  <td><a href="orders-show.html">ORD-2025-0123</a></td>
+                  <td>Fatou Ceesay</td>
+                  <td>7002345</td>
+                  <td>1</td>
+                  <td>D 12,500</td>
+                  <td><span class="badge badge-info">processing</span></td>
+                  <td>Jan 13, 2025</td>
+                  <td><a href="orders-show.html" class="btn btn-sm btn-secondary">View</a></td>
+                </tr>
+                <tr>
+                  <td><a href="orders-show.html">ORD-2025-0122</a></td>
+                  <td>Lamin Touray</td>
+                  <td>7003456</td>
+                  <td>3</td>
+                  <td>D 89,000</td>
+                  <td><span class="badge badge-success">delivered</span></td>
+                  <td>Jan 12, 2025</td>
+                  <td><a href="orders-show.html" class="btn btn-sm btn-secondary">View</a></td>
+                </tr>
+                <tr>
+                  <td><a href="orders-show.html">ORD-2025-0121</a></td>
+                  <td>Mariama Bah</td>
+                  <td>7004567</td>
+                  <td>1</td>
+                  <td>D 28,500</td>
+                  <td><span class="badge badge-success">delivered</span></td>
+                  <td>Jan 11, 2025</td>
+                  <td><a href="orders-show.html" class="btn btn-sm btn-secondary">View</a></td>
+                </tr>
+                <tr>
+                  <td><a href="orders-show.html">ORD-2025-0120</a></td>
+                  <td>Ousman Sanneh</td>
+                  <td>7005678</td>
+                  <td>2</td>
+                  <td>D 52,000</td>
+                  <td><span class="badge badge-secondary">cancelled</span></td>
+                  <td>Jan 10, 2025</td>
+                  <td><a href="orders-show.html" class="btn btn-sm btn-secondary">View</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <p class="text-center mt-md"><a href="index.html">← Back to Demo Index</a></p>
+      </div>
+
+      <footer class="footer">
+        <p>&copy; 2025 Banjul Electronics - BDP Part 1 Project</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order ORD-2025-0124 - Banjul Electronics</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .order-details { display: grid; gap: 0.5rem; }
+    .detail-row { display: flex; gap: 1rem; }
+    .detail-label { font-weight: 600; min-width: 120px; color: var(--text-secondary); }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1 class="logo">Banjul</h1>
+        <span class="logo-subtitle">Electronics CMS</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item"><span class="nav-icon">📊</span> Dashboard</a>
+        <div class="nav-section">Products</div>
+        <a href="products-list.html" class="nav-item"><span class="nav-icon">📦</span> All Products</a>
+        <a href="products-create.html" class="nav-item"><span class="nav-icon">➕</span> Add Product</a>
+        <div class="nav-section">Categories</div>
+        <a href="categories-list.html" class="nav-item"><span class="nav-icon">🏷️</span> Categories</a>
+        <div class="nav-section">Orders</div>
+        <a href="orders-list.html" class="nav-item"><span class="nav-icon">🛒</span> All Orders</a>
+        <div class="nav-section">Inventory</div>
+        <a href="inventory-adjust.html" class="nav-item"><span class="nav-icon">📋</span> Adjust Stock</a>
+        <a href="inventory-low-stock.html" class="nav-item"><span class="nav-icon">⚠️</span> Low Stock</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="header">
+        <div class="header-left"><h2 class="page-title">Order ORD-2025-0124</h2></div>
+        <div class="header-right">
+          <span class="user-name">admin@banjulelectronics.com</span>
+          <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+        </div>
+      </header>
+
+      <div class="content">
+        <div class="card">
+          <div class="card-header">
+            <h2>Order ORD-2025-0124</h2>
+            <a href="orders-list.html" class="btn btn-outline">Back to Orders</a>
+          </div>
+
+          <div class="order-status mb-md">
+            <span class="badge badge-warning" style="font-size: 1rem; padding: 0.5rem 1rem;">pending</span>
+            <form style="display: inline-block; margin-left: 1rem;">
+              <select style="padding: 0.25rem;">
+                <option value="pending" selected>Pending</option>
+                <option value="processing">Processing</option>
+                <option value="delivered">Delivered</option>
+                <option value="cancelled">Cancelled</option>
+              </select>
+              <button type="button" class="btn btn-sm btn-primary" onclick="alert('Status updated! (Demo)')">Update Status</button>
+            </form>
+          </div>
+
+          <div class="order-details mb-lg">
+            <div class="detail-row">
+              <span class="detail-label">Order Date:</span>
+              <span>Jan 14, 2025, 10:30 AM</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Customer:</span>
+              <span>Amadou Jallow</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Phone:</span>
+              <span>7001234</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Email:</span>
+              <span>amadou@email.com</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Notes:</span>
+              <span>Please deliver to Westfield Junction, near the pharmacy.</span>
+            </div>
+          </div>
+
+          <hr>
+          <h3 class="mb-md mt-md">Order Items</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Unit Price</th>
+                <th>Quantity</th>
+                <th>Subtotal</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Samsung 55" Smart TV</td>
+                <td>D 45,000</td>
+                <td>1</td>
+                <td>D 45,000</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="3" style="text-align: right;"><strong>Total:</strong></td>
+                <td><strong>D 45,000</strong></td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <p class="text-center mt-md"><a href="index.html">← Back to Demo Index</a></p>
+      </div>
+
+      <footer class="footer">
+        <p>&copy; 2025 Banjul Electronics - BDP Part 1 Project</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

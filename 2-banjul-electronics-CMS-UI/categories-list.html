@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Categories - Banjul Electronics</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1 class="logo">Banjul</h1>
+        <span class="logo-subtitle">Electronics CMS</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item"><span class="nav-icon">📊</span> Dashboard</a>
+        <div class="nav-section">Products</div>
+        <a href="products-list.html" class="nav-item"><span class="nav-icon">📦</span> All Products</a>
+        <a href="products-create.html" class="nav-item"><span class="nav-icon">➕</span> Add Product</a>
+        <div class="nav-section">Categories</div>
+        <a href="categories-list.html" class="nav-item"><span class="nav-icon">🏷️</span> Categories</a>
+        <div class="nav-section">Orders</div>
+        <a href="orders-list.html" class="nav-item"><span class="nav-icon">🛒</span> All Orders</a>
+        <div class="nav-section">Inventory</div>
+        <a href="inventory-adjust.html" class="nav-item"><span class="nav-icon">📋</span> Adjust Stock</a>
+        <a href="inventory-low-stock.html" class="nav-item"><span class="nav-icon">⚠️</span> Low Stock</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="header">
+        <div class="header-left"><h2 class="page-title">Categories</h2></div>
+        <div class="header-right">
+          <span class="user-name">admin@banjulelectronics.com</span>
+          <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+        </div>
+      </header>
+
+      <div class="content">
+        <div class="card">
+          <div class="card-header">
+            <h2>Categories</h2>
+            <a href="categories-create.html" class="btn btn-primary">Add Category</a>
+          </div>
+
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Category Name</th>
+                  <th>Description</th>
+                  <th>Products</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>TVs & Monitors</strong></td>
+                  <td>Television sets, computer monitors, and display screens</td>
+                  <td>24</td>
+                  <td class="table-actions">
+                    <a href="categories-edit.html" class="btn btn-sm btn-outline">Edit</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Mobile Phones</strong></td>
+                  <td>Smartphones and feature phones from all major brands</td>
+                  <td>45</td>
+                  <td class="table-actions">
+                    <a href="categories-edit.html" class="btn btn-sm btn-outline">Edit</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Computers</strong></td>
+                  <td>Laptops, desktops, and computer components</td>
+                  <td>32</td>
+                  <td class="table-actions">
+                    <a href="categories-edit.html" class="btn btn-sm btn-outline">Edit</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Accessories</strong></td>
+                  <td>Chargers, cables, cases, earphones, and other accessories</td>
+                  <td>55</td>
+                  <td class="table-actions">
+                    <a href="categories-edit.html" class="btn btn-sm btn-outline">Edit</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Home Appliances</strong></td>
+                  <td>Fans, air conditioners, refrigerators, and kitchen appliances</td>
+                  <td>28</td>
+                  <td class="table-actions">
+                    <a href="categories-edit.html" class="btn btn-sm btn-outline">Edit</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Audio Equipment</strong></td>
+                  <td>Speakers, sound systems, and audio devices</td>
+                  <td>18</td>
+                  <td class="table-actions">
+                    <a href="categories-edit.html" class="btn btn-sm btn-outline">Edit</a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <p class="text-center mt-md"><a href="index.html">← Back to Demo Index</a></p>
+      </div>
+
+      <footer class="footer">
+        <p>&copy; 2025 Banjul Electronics - BDP Part 1 Project</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

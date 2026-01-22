@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Banjul Electronics</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1 class="logo">Banjul</h1>
+        <span class="logo-subtitle">Electronics CMS</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item"><span class="nav-icon">📊</span> Dashboard</a>
+        <div class="nav-section">Products</div>
+        <a href="products-list.html" class="nav-item"><span class="nav-icon">📦</span> All Products</a>
+        <a href="products-create.html" class="nav-item"><span class="nav-icon">➕</span> Add Product</a>
+        <div class="nav-section">Categories</div>
+        <a href="categories-list.html" class="nav-item"><span class="nav-icon">🏷️</span> Categories</a>
+        <div class="nav-section">Orders</div>
+        <a href="orders-list.html" class="nav-item"><span class="nav-icon">🛒</span> All Orders</a>
+        <div class="nav-section">Inventory</div>
+        <a href="inventory-adjust.html" class="nav-item"><span class="nav-icon">📋</span> Adjust Stock</a>
+        <a href="inventory-low-stock.html" class="nav-item"><span class="nav-icon">⚠️</span> Low Stock</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="header">
+        <div class="header-left"><h2 class="page-title">Dashboard</h2></div>
+        <div class="header-right">
+          <span class="user-name">admin@banjulelectronics.com</span>
+          <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+        </div>
+      </header>
+
+      <div class="content">
+        <div class="dashboard">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon">📦</div>
+              <div class="stat-info">
+                <span class="stat-value">156</span>
+                <span class="stat-label">Total Products</span>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon">🏷️</div>
+              <div class="stat-info">
+                <span class="stat-value">8</span>
+                <span class="stat-label">Categories</span>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon">🛒</div>
+              <div class="stat-info">
+                <span class="stat-value">24</span>
+                <span class="stat-label">Pending Orders</span>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon">⚠️</div>
+              <div class="stat-info">
+                <span class="stat-value">12</span>
+                <span class="stat-label">Low Stock Items</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-grid">
+            <div class="card">
+              <div class="card-header">
+                <h3>Quick Actions</h3>
+              </div>
+              <div class="quick-actions">
+                <a href="products-create.html" class="btn btn-primary">Add Product</a>
+                <a href="orders-list.html" class="btn btn-secondary">View Orders</a>
+                <a href="inventory-adjust.html" class="btn btn-secondary">Adjust Stock</a>
+                <a href="inventory-low-stock.html" class="btn btn-outline">Low Stock Report</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h3>Recent Orders</h3>
+              </div>
+              <ul class="activity-list">
+                <li class="activity-item">
+                  <span class="activity-text">ORD-2025-0124 - D 45,000</span>
+                  <span class="activity-time"><span class="badge badge-warning">pending</span></span>
+                </li>
+                <li class="activity-item">
+                  <span class="activity-text">ORD-2025-0123 - D 12,500</span>
+                  <span class="activity-time"><span class="badge badge-info">processing</span></span>
+                </li>
+                <li class="activity-item">
+                  <span class="activity-text">ORD-2025-0122 - D 89,000</span>
+                  <span class="activity-time"><span class="badge badge-success">delivered</span></span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-center mt-md"><a href="index.html">← Back to Demo Index</a></p>
+      </div>
+
+      <footer class="footer">
+        <p>&copy; 2025 Banjul Electronics - BDP Part 1 Project</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

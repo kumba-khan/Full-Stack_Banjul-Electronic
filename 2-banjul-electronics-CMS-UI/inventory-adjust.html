@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adjust Stock - Banjul Electronics</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1 class="logo">Banjul</h1>
+        <span class="logo-subtitle">Electronics CMS</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item"><span class="nav-icon">📊</span> Dashboard</a>
+        <div class="nav-section">Products</div>
+        <a href="products-list.html" class="nav-item"><span class="nav-icon">📦</span> All Products</a>
+        <a href="products-create.html" class="nav-item"><span class="nav-icon">➕</span> Add Product</a>
+        <div class="nav-section">Categories</div>
+        <a href="categories-list.html" class="nav-item"><span class="nav-icon">🏷️</span> Categories</a>
+        <div class="nav-section">Orders</div>
+        <a href="orders-list.html" class="nav-item"><span class="nav-icon">🛒</span> All Orders</a>
+        <div class="nav-section">Inventory</div>
+        <a href="inventory-adjust.html" class="nav-item"><span class="nav-icon">📋</span> Adjust Stock</a>
+        <a href="inventory-low-stock.html" class="nav-item"><span class="nav-icon">⚠️</span> Low Stock</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="header">
+        <div class="header-left"><h2 class="page-title">Adjust Stock</h2></div>
+        <div class="header-right">
+          <span class="user-name">admin@banjulelectronics.com</span>
+          <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+        </div>
+      </header>
+
+      <div class="content">
+        <div class="card">
+          <div class="card-header">
+            <h2>Adjust Stock</h2>
+            <a href="products-list.html" class="btn btn-outline">Back to Products</a>
+          </div>
+
+          <form action="#">
+            <div class="form-group">
+              <label for="productId">Product *</label>
+              <select id="productId" name="productId" required>
+                <option value="">Select Product</option>
+                <option value="1">Samsung 55" Smart TV (TV-SAM-55) - Current: 8</option>
+                <option value="2">iPhone 15 Pro 256GB (PH-IP15-256) - Current: 3</option>
+                <option value="3">HP Pavilion Laptop 15 (PC-HP-PAV15) - Current: 12</option>
+                <option value="4">Samsung Galaxy A54 (PH-SAM-A54) - Current: 15</option>
+                <option value="5">Wireless Bluetooth Earbuds (ACC-BT-EAR) - Current: 2</option>
+                <option value="6">LG 32" Monitor (TV-LG-32M) - Current: 6</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="changeType">Adjustment Type *</label>
+                <select id="changeType" name="changeType" required>
+                  <option value="addition">Add Stock</option>
+                  <option value="removal">Remove Stock</option>
+                  <option value="adjustment">Set Exact Quantity</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="quantity">Quantity *</label>
+                <input type="number" id="quantity" name="quantity" min="0" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="reason">Reason</label>
+              <input type="text" id="reason" name="reason" placeholder="e.g., New shipment, Damaged items, Stock count">
+            </div>
+
+            <div class="form-group">
+              <button type="button" class="btn btn-primary" onclick="alert('Stock adjusted! (Demo)')">Apply Adjustment</button>
+              <a href="products-list.html" class="btn btn-outline">Cancel</a>
+            </div>
+          </form>
+        </div>
+
+        <p class="text-center mt-md"><a href="index.html">← Back to Demo Index</a></p>
+      </div>
+
+      <footer class="footer">
+        <p>&copy; 2025 Banjul Electronics - BDP Part 1 Project</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
