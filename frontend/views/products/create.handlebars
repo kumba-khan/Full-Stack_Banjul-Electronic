@@ -1,0 +1,110 @@
+<header class="header">
+  <div class="header-left"><h2 class="page-title">Add Product</h2></div>
+  <div class="header-right">
+    <span class="user-name">admin@banjulelectronics.com</span>
+    <a href="/auth/login" class="btn btn-outline btn-sm">Logout</a>
+  </div>
+</header>
+
+<div class="content">
+  <div class="card">
+    <div class="card-header">
+      <h2>Add New Product</h2>
+      <a href="/products" class="btn btn-outline">Back to Products</a>
+    </div>
+
+    <form action="#">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">Product Name *</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            placeholder="e.g., Samsung 55 Smart TV"
+          />
+        </div>
+        <div class="form-group">
+          <label for="sku">SKU *</label>
+          <input
+            type="text"
+            id="sku"
+            name="sku"
+            required
+            placeholder="e.g., TV-SAM-55"
+          />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="description">Description</label>
+        <textarea
+          id="description"
+          name="description"
+          rows="3"
+          placeholder="Product description"
+        ></textarea>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="category">Category *</label>
+          <select id="category" name="category" required>
+            <option value="">Select Category</option>
+            <option value="1">TVs & Monitors</option>
+            <option value="2">Mobile Phones</option>
+            <option value="3">Computers</option>
+            <option value="4">Accessories</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="price">Price (GMD) *</label>
+          <input
+            type="number"
+            id="price"
+            name="price"
+            required
+            min="0"
+            placeholder="0"
+          />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="stockQuantity">Stock Quantity *</label>
+          <input
+            type="number"
+            id="stockQuantity"
+            name="stockQuantity"
+            required
+            min="0"
+            value="0"
+          />
+        </div>
+        <div class="form-group">
+          <label for="lowStockThreshold">Low Stock Threshold</label>
+          <input
+            type="number"
+            id="lowStockThreshold"
+            name="lowStockThreshold"
+            min="0"
+            value="5"
+          />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <button
+          type="button"
+          class="btn btn-primary"
+          onclick="alert('Product created! (Demo)')"
+        >Create Product</button>
+        <a href="/products" class="btn btn-outline">Cancel</a>
+      </div>
+    </form>
+  </div>
+
+  <p class="text-center mt-md"><a href="index.html">← Back to Demo Index</a></p>
+</div>

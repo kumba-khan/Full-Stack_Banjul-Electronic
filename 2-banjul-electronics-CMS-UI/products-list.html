@@ -1,163 +1,215 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Products - Banjul Electronics</title>
-  <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-  <div class="app-container">
-    <aside class="sidebar">
-      <div class="sidebar-header">
-        <h1 class="logo">Banjul</h1>
-        <span class="logo-subtitle">Electronics CMS</span>
-      </div>
-      <nav class="sidebar-nav">
-        <a href="dashboard.html" class="nav-item"><span class="nav-icon">📊</span> Dashboard</a>
-        <div class="nav-section">Products</div>
-        <a href="products-list.html" class="nav-item"><span class="nav-icon">📦</span> All Products</a>
-        <a href="products-create.html" class="nav-item"><span class="nav-icon">➕</span> Add Product</a>
-        <div class="nav-section">Categories</div>
-        <a href="categories-list.html" class="nav-item"><span class="nav-icon">🏷️</span> Categories</a>
-        <div class="nav-section">Orders</div>
-        <a href="orders-list.html" class="nav-item"><span class="nav-icon">🛒</span> All Orders</a>
-        <div class="nav-section">Inventory</div>
-        <a href="inventory-adjust.html" class="nav-item"><span class="nav-icon">📋</span> Adjust Stock</a>
-        <a href="inventory-low-stock.html" class="nav-item"><span class="nav-icon">⚠️</span> Low Stock</a>
-      </nav>
-    </aside>
-
-    <main class="main-content">
-      <header class="header">
-        <div class="header-left"><h2 class="page-title">Products</h2></div>
-        <div class="header-right">
-          <span class="user-name">admin@banjulelectronics.com</span>
-          <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products - Banjul Electronics</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <h1 class="logo">Banjul</h1>
+          <span class="logo-subtitle">Electronics CMS</span>
         </div>
-      </header>
+        <nav class="sidebar-nav">
+          <a href="/" class="nav-item"
+            ><span class="nav-icon">📊</span> Dashboard</a
+          >
+          <div class="nav-section">Products</div>
+          <a href="products-list.html" class="nav-item"
+            ><span class="nav-icon">📦</span> All Products</a
+          >
+          <a href="products-create.html" class="nav-item"
+            ><span class="nav-icon">➕</span> Add Product</a
+          >
+          <div class="nav-section">Categories</div>
+          <a href="categories-list.html" class="nav-item"
+            ><span class="nav-icon">🏷️</span> Categories</a
+          >
+          <div class="nav-section">Orders</div>
+          <a href="orders-list.html" class="nav-item"
+            ><span class="nav-icon">🛒</span> All Orders</a
+          >
+          <div class="nav-section">Inventory</div>
+          <a href="inventory-adjust.html" class="nav-item"
+            ><span class="nav-icon">📋</span> Adjust Stock</a
+          >
+          <a href="inventory-low-stock.html" class="nav-item"
+            ><span class="nav-icon">⚠️</span> Low Stock</a
+          >
+        </nav>
+      </aside>
 
-      <div class="content">
-        <div class="card">
-          <div class="card-header">
-            <h2>Products</h2>
-            <a href="products-create.html" class="btn btn-primary">Add Product</a>
+      <main class="main-content">
+        <header class="header">
+          <div class="header-left"><h2 class="page-title">Products</h2></div>
+          <div class="header-right">
+            <span class="user-name">admin@banjulelectronics.com</span>
+            <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+          </div>
+        </header>
+
+        <div class="content">
+          <div class="card">
+            <div class="card-header">
+              <h2>Products</h2>
+              <a href="products-create.html" class="btn btn-primary"
+                >Add Product</a
+              >
+            </div>
+
+            <form class="form-inline mb-md">
+              <div class="form-group">
+                <input type="text" placeholder="Search products..." value="" />
+              </div>
+              <div class="form-group">
+                <select>
+                  <option value="">All Categories</option>
+                  <option value="1">TVs & Monitors</option>
+                  <option value="2">Mobile Phones</option>
+                  <option value="3">Computers</option>
+                  <option value="4">Accessories</option>
+                </select>
+              </div>
+              <button type="button" class="btn btn-secondary">Filter</button>
+            </form>
+
+            <div class="table-container">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Product</th>
+                    <th>SKU</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Stock</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <a href="products-show.html">Samsung 55" Smart TV</a>
+                    </td>
+                    <td>TV-SAM-55</td>
+                    <td>TVs & Monitors</td>
+                    <td>D 45,000</td>
+                    <td>8</td>
+                    <td><span class="badge badge-success">OK</span></td>
+                    <td class="table-actions">
+                      <a
+                        href="products-show.html"
+                        class="btn btn-sm btn-secondary"
+                        >View</a
+                      >
+                      <a href="#" class="btn btn-sm btn-outline">Edit</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="products-show.html">iPhone 15 Pro 256GB</a>
+                    </td>
+                    <td>PH-IP15-256</td>
+                    <td>Mobile Phones</td>
+                    <td>D 89,000</td>
+                    <td>3</td>
+                    <td><span class="badge badge-warning">Low Stock</span></td>
+                    <td class="table-actions">
+                      <a
+                        href="products-show.html"
+                        class="btn btn-sm btn-secondary"
+                        >View</a
+                      >
+                      <a href="#" class="btn btn-sm btn-outline">Edit</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="products-show.html">HP Pavilion Laptop 15</a>
+                    </td>
+                    <td>PC-HP-PAV15</td>
+                    <td>Computers</td>
+                    <td>D 52,000</td>
+                    <td>12</td>
+                    <td><span class="badge badge-success">OK</span></td>
+                    <td class="table-actions">
+                      <a
+                        href="products-show.html"
+                        class="btn btn-sm btn-secondary"
+                        >View</a
+                      >
+                      <a href="#" class="btn btn-sm btn-outline">Edit</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><a href="products-show.html">Samsung Galaxy A54</a></td>
+                    <td>PH-SAM-A54</td>
+                    <td>Mobile Phones</td>
+                    <td>D 28,500</td>
+                    <td>15</td>
+                    <td><span class="badge badge-success">OK</span></td>
+                    <td class="table-actions">
+                      <a
+                        href="products-show.html"
+                        class="btn btn-sm btn-secondary"
+                        >View</a
+                      >
+                      <a href="#" class="btn btn-sm btn-outline">Edit</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="products-show.html"
+                        >Wireless Bluetooth Earbuds</a
+                      >
+                    </td>
+                    <td>ACC-BT-EAR</td>
+                    <td>Accessories</td>
+                    <td>D 2,500</td>
+                    <td>2</td>
+                    <td><span class="badge badge-danger">Critical</span></td>
+                    <td class="table-actions">
+                      <a
+                        href="products-show.html"
+                        class="btn btn-sm btn-secondary"
+                        >View</a
+                      >
+                      <a href="#" class="btn btn-sm btn-outline">Edit</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><a href="products-show.html">LG 32" Monitor</a></td>
+                    <td>TV-LG-32M</td>
+                    <td>TVs & Monitors</td>
+                    <td>D 18,000</td>
+                    <td>6</td>
+                    <td><span class="badge badge-success">OK</span></td>
+                    <td class="table-actions">
+                      <a
+                        href="products-show.html"
+                        class="btn btn-sm btn-secondary"
+                        >View</a
+                      >
+                      <a href="#" class="btn btn-sm btn-outline">Edit</a>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
 
-          <form class="form-inline mb-md">
-            <div class="form-group">
-              <input type="text" placeholder="Search products..." value="">
-            </div>
-            <div class="form-group">
-              <select>
-                <option value="">All Categories</option>
-                <option value="1">TVs & Monitors</option>
-                <option value="2">Mobile Phones</option>
-                <option value="3">Computers</option>
-                <option value="4">Accessories</option>
-              </select>
-            </div>
-            <button type="button" class="btn btn-secondary">Filter</button>
-          </form>
-
-          <div class="table-container">
-            <table>
-              <thead>
-                <tr>
-                  <th>Product</th>
-                  <th>SKU</th>
-                  <th>Category</th>
-                  <th>Price</th>
-                  <th>Stock</th>
-                  <th>Status</th>
-                  <th>Actions</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td><a href="products-show.html">Samsung 55" Smart TV</a></td>
-                  <td>TV-SAM-55</td>
-                  <td>TVs & Monitors</td>
-                  <td>D 45,000</td>
-                  <td>8</td>
-                  <td><span class="badge badge-success">OK</span></td>
-                  <td class="table-actions">
-                    <a href="products-show.html" class="btn btn-sm btn-secondary">View</a>
-                    <a href="#" class="btn btn-sm btn-outline">Edit</a>
-                  </td>
-                </tr>
-                <tr>
-                  <td><a href="products-show.html">iPhone 15 Pro 256GB</a></td>
-                  <td>PH-IP15-256</td>
-                  <td>Mobile Phones</td>
-                  <td>D 89,000</td>
-                  <td>3</td>
-                  <td><span class="badge badge-warning">Low Stock</span></td>
-                  <td class="table-actions">
-                    <a href="products-show.html" class="btn btn-sm btn-secondary">View</a>
-                    <a href="#" class="btn btn-sm btn-outline">Edit</a>
-                  </td>
-                </tr>
-                <tr>
-                  <td><a href="products-show.html">HP Pavilion Laptop 15</a></td>
-                  <td>PC-HP-PAV15</td>
-                  <td>Computers</td>
-                  <td>D 52,000</td>
-                  <td>12</td>
-                  <td><span class="badge badge-success">OK</span></td>
-                  <td class="table-actions">
-                    <a href="products-show.html" class="btn btn-sm btn-secondary">View</a>
-                    <a href="#" class="btn btn-sm btn-outline">Edit</a>
-                  </td>
-                </tr>
-                <tr>
-                  <td><a href="products-show.html">Samsung Galaxy A54</a></td>
-                  <td>PH-SAM-A54</td>
-                  <td>Mobile Phones</td>
-                  <td>D 28,500</td>
-                  <td>15</td>
-                  <td><span class="badge badge-success">OK</span></td>
-                  <td class="table-actions">
-                    <a href="products-show.html" class="btn btn-sm btn-secondary">View</a>
-                    <a href="#" class="btn btn-sm btn-outline">Edit</a>
-                  </td>
-                </tr>
-                <tr>
-                  <td><a href="products-show.html">Wireless Bluetooth Earbuds</a></td>
-                  <td>ACC-BT-EAR</td>
-                  <td>Accessories</td>
-                  <td>D 2,500</td>
-                  <td>2</td>
-                  <td><span class="badge badge-danger">Critical</span></td>
-                  <td class="table-actions">
-                    <a href="products-show.html" class="btn btn-sm btn-secondary">View</a>
-                    <a href="#" class="btn btn-sm btn-outline">Edit</a>
-                  </td>
-                </tr>
-                <tr>
-                  <td><a href="products-show.html">LG 32" Monitor</a></td>
-                  <td>TV-LG-32M</td>
-                  <td>TVs & Monitors</td>
-                  <td>D 18,000</td>
-                  <td>6</td>
-                  <td><span class="badge badge-success">OK</span></td>
-                  <td class="table-actions">
-                    <a href="products-show.html" class="btn btn-sm btn-secondary">View</a>
-                    <a href="#" class="btn btn-sm btn-outline">Edit</a>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
+          <p class="text-center mt-md">
+            <a href="index.html">← Back to Demo Index</a>
+          </p>
         </div>
 
-        <p class="text-center mt-md"><a href="index.html">← Back to Demo Index</a></p>
-      </div>
-
-      <footer class="footer">
-        <p>&copy; 2025 Banjul Electronics - BDP Part 1 Project</p>
-      </footer>
-    </main>
-  </div>
-</body>
+        <footer class="footer">
+          <p>&copy; 2025 Banjul Electronics - BDP Part 1 Project</p>
+        </footer>
+      </main>
+    </div>
+  </body>
 </html>

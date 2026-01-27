@@ -1,0 +1,78 @@
+<header class="header">
+  <div class="header-left"><h2 class="page-title">Categories</h2></div>
+  <div class="header-right">
+    <span class="user-name">admin@banjulelectronics.com</span>
+    <a href="/auth/login" class="btn btn-outline btn-sm">Logout</a>
+  </div>
+</header>
+{{! Flash messages }}
+{{#if success}}
+  <div class="alert alert-success">
+    {{success}}
+  </div>
+{{/if}}
+
+{{#if error}}
+  <div class="alert alert-danger">
+    {{error}}
+  </div>
+{{/if}}
+
+<div class="content">
+  <div class="card">
+    <div class="card-header">
+      <h2>Categories</h2>
+      <a href="/categories/create" class="btn btn-primary">Add Category</a>
+    </div>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Category Name</th>
+            <th>Description</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+
+          {{! 🔹 DYNAMIC CATEGORIES FROM DATABASE }}
+          {{#each categories}}
+            <tr>
+              <td><strong>{{name}}</strong></td>
+              <td>{{description}}</td>
+              <td>{{status}}</td>
+              <td class="table-actions">
+                <a
+                  href="/categories/{{_id}}/edit"
+                  class="btn btn-sm btn-outline"
+                >
+                  Edit
+                </a>
+
+                <!-- Delete button -->
+                <form
+                  action="/categories/{{_id}}?_method=DELETE"
+                  method="POST"
+                  style="display:inline;"
+                  onsubmit="return confirm('Are you sure you want to delete this category?');"
+                >
+                  <button
+                    type="submit"
+                    class="btn btn-sm btn-danger"
+                  >Delete</button>
+                </form>
+
+              </td>
+            </tr>
+          {{/each}}
+
+        </tbody>
+
+      </table>
+    </div>
+  </div>
+
+  <p class="text-center mt-md"><a href="index.html">← Back to Demo Index</a></p>
+</div>

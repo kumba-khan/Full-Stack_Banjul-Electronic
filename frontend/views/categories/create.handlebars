@@ -1,0 +1,67 @@
+<header class="header">
+  <div class="header-left"><h2 class="page-title">Add Category</h2></div>
+  <div class="header-right">
+    <span class="user-name">admin@banjulelectronics.com</span>
+    <a href="/auth/login" class="btn btn-outline btn-sm">Logout</a>
+  </div>
+</header>
+{{! Flash messages }}
+{{#if success}}
+  <div class="alert alert-success">
+    {{success}}
+  </div>
+{{/if}}
+
+{{#if error}}
+  <div class="alert alert-danger">
+    {{error}}
+  </div>
+{{/if}}
+
+<div class="content">
+  <div class="card">
+    <div class="card-header">
+      <h2>Add New Category</h2>
+      <a href="/categories" class="btn btn-outline">Back to Categories</a>
+    </div>
+
+    <form action="/categories" method="POST">
+      <div class="form-group">
+        <label for="name">Category Name *</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          required
+          placeholder="e.g., Home Appliances"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="description">Description</label>
+        <textarea
+          id="description"
+          name="description"
+          rows="3"
+          placeholder="Category description..."
+        ></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="status">Status</label>
+        <select id="status" name="status">
+          <option value="active">Active</option>
+          <option value="inactive">Inactive</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <button type="submit" class="btn btn-primary">Create Category</button>
+        <a href="/categories" class="btn btn-outline">Cancel</a>
+      </div>
+    </form>
+
+  </div>
+
+  <p class="text-center mt-md"><a href="index.html">← Back to Demo Index</a></p>
+</div>

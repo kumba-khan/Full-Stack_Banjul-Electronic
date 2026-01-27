@@ -1,35 +1,55 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Login - Banjul Electronics</title>
-  <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-  <div class="auth-container">
-    <div class="auth-card">
-      <div class="auth-header">
-        <h1>Banjul Electronics</h1>
-        <p>Admin Login</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Banjul Electronics</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="auth-container">
+      <div class="auth-card">
+        <div class="auth-header">
+          <h1>Banjul Electronics</h1>
+          <p>Admin Login</p>
+        </div>
+
+        <form action="/auth/login" method="POST" class="auth-form">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              placeholder="admin@banjulelectronics.com"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              required
+              placeholder="Enter password"
+            />
+          </div>
+
+          <button
+            type="button"
+            class="btn btn-primary btn-block"
+            onclick="window.location.href = 'dashboard.html'"
+          >
+            Login
+          </button>
+        </form>
+
+        <p class="text-center mt-md">
+          <a href="index.html">← Back to Demo Index</a>
+        </p>
       </div>
-
-      <form action="#" method="POST" class="auth-form">
-        <div class="form-group">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" required placeholder="admin@banjulelectronics.com">
-        </div>
-
-        <div class="form-group">
-          <label for="password">Password</label>
-          <input type="password" id="password" name="password" required placeholder="Enter password">
-        </div>
-
-        <button type="button" class="btn btn-primary btn-block" onclick="window.location.href='dashboard.html'">Login</button>
-      </form>
-
-      <p class="text-center mt-md"><a href="index.html">← Back to Demo Index</a></p>
     </div>
-  </div>
-</body>
+  </body>
 </html>

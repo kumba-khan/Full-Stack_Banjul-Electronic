@@ -1,0 +1,152 @@
+<header class="header">
+  <div class="header-left"><h2 class="page-title">Products</h2></div>
+  <div class="header-right">
+    <span class="user-name">admin@banjulelectronics.com</span>
+    <a href="/auth/login" class="btn btn-outline btn-sm">Logout</a>
+  </div>
+</header>
+
+<div class="content">
+  <div class="card">
+    <div class="card-header">
+      <h2>Products</h2>
+      <a href="/products" class="btn btn-primary">Add Product</a>
+    </div>
+
+    <form class="form-inline mb-md">
+      <div class="form-group">
+        <input type="text" placeholder="Search products..." value="" />
+      </div>
+      <div class="form-group">
+        <select>
+          <option value="">All Categories</option>
+          <option value="1">TVs & Monitors</option>
+          <option value="2">Mobile Phones</option>
+          <option value="3">Computers</option>
+          <option value="4">Accessories</option>
+        </select>
+      </div>
+      <button type="button" class="btn btn-secondary">Filter</button>
+    </form>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>SKU</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Stock</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <a href="/products-show">Samsung 55" Smart TV</a>
+            </td>
+            <td>TV-SAM-55</td>
+            <td>TVs & Monitors</td>
+            <td>D 45,000</td>
+            <td>8</td>
+            <td><span class="badge badge-success">OK</span></td>
+            <td class="table-actions">
+              <a
+                href="products-show.html"
+                class="btn btn-sm btn-secondary"
+              >View</a>
+              <a href="#" class="btn btn-sm btn-outline">Edit</a>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <a href="products-show.html">iPhone 15 Pro 256GB</a>
+            </td>
+            <td>PH-IP15-256</td>
+            <td>Mobile Phones</td>
+            <td>D 89,000</td>
+            <td>3</td>
+            <td><span class="badge badge-warning">Low Stock</span></td>
+            <td class="table-actions">
+              <a
+                href="products-show.html"
+                class="btn btn-sm btn-secondary"
+              >View</a>
+              <a href="#" class="btn btn-sm btn-outline">Edit</a>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <a href="products-show.html">HP Pavilion Laptop 15</a>
+            </td>
+            <td>PC-HP-PAV15</td>
+            <td>Computers</td>
+            <td>D 52,000</td>
+            <td>12</td>
+            <td><span class="badge badge-success">OK</span></td>
+            <td class="table-actions">
+              <a
+                href="products-show.html"
+                class="btn btn-sm btn-secondary"
+              >View</a>
+              <a href="#" class="btn btn-sm btn-outline">Edit</a>
+            </td>
+          </tr>
+          <tr>
+            <td><a href="products-show.html">Samsung Galaxy A54</a></td>
+            <td>PH-SAM-A54</td>
+            <td>Mobile Phones</td>
+            <td>D 28,500</td>
+            <td>15</td>
+            <td><span class="badge badge-success">OK</span></td>
+            <td class="table-actions">
+              <a
+                href="products-show.html"
+                class="btn btn-sm btn-secondary"
+              >View</a>
+              <a href="#" class="btn btn-sm btn-outline">Edit</a>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <a href="products-show.html">Wireless Bluetooth Earbuds</a>
+            </td>
+            <td>ACC-BT-EAR</td>
+            <td>Accessories</td>
+            <td>D 2,500</td>
+            <td>2</td>
+            <td><span class="badge badge-danger">Critical</span></td>
+            <td class="table-actions">
+              <a
+                href="products-show.html"
+                class="btn btn-sm btn-secondary"
+              >View</a>
+              <a href="#" class="btn btn-sm btn-outline">Edit</a>
+            </td>
+          </tr>
+          <tr>
+            <td><a href="products-show.html">LG 32" Monitor</a></td>
+            <td>TV-LG-32M</td>
+            <td>TVs & Monitors</td>
+            <td>D 18,000</td>
+            <td>6</td>
+            <td><span class="badge badge-success">OK</span></td>
+            <td class="table-actions">
+              <a
+                href="products-show.html"
+                class="btn btn-sm btn-secondary"
+              >View</a>
+              <a href="#" class="btn btn-sm btn-outline">Edit</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <p class="text-center mt-md">
+    <a href="index.html">← Back to Demo Index</a>
+  </p>
+</div>

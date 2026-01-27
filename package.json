@@ -1,0 +1,35 @@
+{
+  "name": "full-stack-ems-banjul-electronics-final-project(jcc",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kumba-khan/Full-Stack_Banjul-Electronic.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kumba-khan/Full-Stack_Banjul-Electronic/issues"
+  },
+  "homepage": "https://github.com/kumba-khan/Full-Stack_Banjul-Electronic#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "connect-flash": "^0.1.1",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-handlebars": "^8.0.4",
+    "express-session": "^1.19.0",
+    "method-override": "^3.0.0",
+    "mongoose": "^9.1.5",
+    "nodemon": "^3.1.11"
+  }
+}
