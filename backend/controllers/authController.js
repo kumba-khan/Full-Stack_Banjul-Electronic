@@ -4,7 +4,7 @@ import User from "../models/User.js";
 // Show login page
 export const showLogin = (req, res) => {
   res.render("auth/login", {
-    layout: false, // disables main.handlebars
+    layout: false,
     title: "Login",
   });
 };
@@ -34,7 +34,7 @@ export const login = async (req, res) => {
     };
 
     req.flash("success", "Login successful");
-    res.redirect("/"); // redirect to dashboard
+    res.redirect("/");
   } catch (error) {
     console.error(error);
     req.flash("error", "Login failed");

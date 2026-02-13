@@ -1,28 +1,17 @@
 <header class="header">
   <div class="header-left"><h2 class="page-title">Edit Category</h2></div>
   <div class="header-right">
-    <span class="user-name">admin@banjulelectronics.com</span>
+    <span class="user-name">{{user.email}}</span>
     <a href="/auth/login" class="btn btn-outline btn-sm">Logout</a>
   </div>
 </header>
-{{!-- Flash messages --}}
-{{#if success}}
-  <div class="alert alert-success">
-    {{success}}
-  </div>
-{{/if}}
+{{>actionMessage}}
 
-{{#if error}}
-  <div class="alert alert-danger">
-    {{error}}
-  </div>
-{{/if}}
 
 <div class="content">
   <div class="card">
     <div class="card-header">
-      <h2>Edit Category: TVs & Monitors</h2>
-      <a href="/categories" class="btn btn-outline">Back to Categories</a>
+ <h2>Edit Category:  {{category.name}}</h2>      <a href="/categories" class="btn btn-outline">Back to Categories</a>
     </div>
 
     <form action="/categories/{{category._id}}?_method=PUT" method="POST">
@@ -30,11 +19,19 @@
     <label for="name">Category Name *</label>
     <input type="text" id="name" name="name" required value="{{category.name}}" />
   </div>
-
   <div class="form-group">
     <label for="description">Description</label>
     <textarea id="description" name="description" rows="3">{{category.description}}</textarea>
   </div>
+
+  <div class="form-group">
+    <label for="productsCount
+">Products</label>
+    <textarea id="productsCount" name="productsCount">{{category.productsCount
+}}</textarea>
+  </div>
+
+
 
   <div class="form-group">
     <label for="status">Status</label>
@@ -52,5 +49,5 @@
 
   </div>
 
-  <p class="text-center mt-md"><a href="index.html">← Back to Demo Index</a></p>
+ 
 </div>

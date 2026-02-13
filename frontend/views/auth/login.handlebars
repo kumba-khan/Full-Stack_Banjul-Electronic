@@ -5,6 +5,8 @@
     <title>{{title}} - Banjul Electronics</title>
     <link rel="stylesheet" href="/css/style.css" />
   </head>
+  {{>actionMessage}}
+
   <body>
     <div class="auth-container">
       <div class="auth-card">
@@ -13,10 +15,7 @@
           <p>Admin Login</p>
         </div>
 
-        {{#if error}}
-          <div class="alert alert-danger">{{error}}</div>
-        {{/if}}
-
+        
         <form action="/auth/login" method="POST" class="auth-form">
           <div class="form-group">
             <label for="email">Email</label>
@@ -44,7 +43,7 @@
           <button type="submit" class="btn btn-primary btn-block">Login</button>
         </form>
 
-        <p class="text-center mt-md"><a href="/">← Back to Demo Index</a></p>
+       
       </div>
     </div>
   </body>

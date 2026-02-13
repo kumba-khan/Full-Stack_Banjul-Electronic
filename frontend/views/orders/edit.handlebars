@@ -1,0 +1,91 @@
+<header class="header">
+  <div class="header-left"><h2 class="page-title">Edit Order</h2></div>
+  <div class="header-right">
+    <span class="user-name">{{user.email}}</span>
+    <a href="/auth/login" class="btn btn-outline btn-sm">Logout</a>
+  </div>
+</header>
+
+{{>actionMessage}}
+
+<div class="content">
+  <div class="card">
+    <div class="card-header">
+      <h2>Edit Order: {{order.order_number}}</h2>
+      <a href="/orders" class="btn btn-outline">Back to Orders</a>
+    </div>
+
+<form action="/orders/{{order._id}}/edit?_method=PUT" method="POST">
+      <!-- Customer Info -->
+      <div class="form-row">
+        <div class="form-group">
+          <label for="customerName">Customer Name *</label>
+          <input type="text" id="customerName" name="customerName" required value="{{order.customer_name}}">
+        </div>
+        <div class="form-group">
+          <label for="customerPhone">Phone *</label>
+          <input type="text" id="customerPhone" name="customerPhone" required value="{{order.customer_phone}}">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="customerEmail">Email</label>
+          <input type="email" id="customerEmail" name="customerEmail" value="{{order.customer_email}}">
+        </div>
+        <div class="form-group">
+          <label for="orderNotes">Notes</label>
+          <textarea id="orderNotes" name="notes" rows="2">{{order.order_notes}}</textarea>
+        </div>
+      </div>
+
+      <!-- Order Status -->
+      <div class="form-group">
+        <label for="status">Status</label>
+        <select id="status" name="status">
+          <option value="pending" {{#if (eq order.status "pending")}}selected{{/if}}>Pending</option>
+          <option value="processing" {{#if (eq order.status "processing")}}selected{{/if}}>Processing</option>
+          <option value="delivered" {{#if (eq order.status "delivered")}}selected{{/if}}>Delivered</option>
+          <option value="cancelled" {{#if (eq order.status "cancelled")}}selected{{/if}}>Cancelled</option>
+        </select>
+      </div>
+
+      <!-- Order Items (read-only for now) -->
+      <h3 class="mb-md mt-md">Order Items</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Unit Price</th>
+            <th>Quantity</th>
+            <th>Subtotal</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{#each order.order_items}}
+          <tr>
+            <td>{{this.product_id.name}}</td>
+            <td>D {{this.unit_price}}</td>
+            <td>{{this.quantity}}</td>
+            <td>D {{this.sub_total}}</td>
+          </tr>
+          {{/each}}
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3" style="text-align: right;"><strong>Total:</strong></td>
+            <td><strong>D {{totalAmount}}</strong></td>
+          </tr>
+        </tfoot>
+      </table>
+
+      <!-- Buttons -->
+      <div class="form-group mt-md">
+        <button type="submit" class="btn btn-primary">Update Order</button>
+        <a href="/orders" class="btn btn-outline">Cancel</a>
+      </div>
+    </form>
+  </div>
+
+  <p class="text-center mt-md"><a href="/orders">← Back to Orders</a></p>
+</div>

@@ -1,0 +1,88 @@
+<header class="header">
+  <div class="header-left"><h2 class="page-title">Orders</h2></div>
+  <div class="header-right">
+    <span class="user-name">{{user.email}}</span>
+    <a href="/auth/login" class="btn btn-outline btn-sm">Logout</a>
+  </div>
+</header>
+{{>actionMessage}}
+
+<div class="content">
+  <div class="card">
+    <div class="card-header">
+      <h2>Orders</h2>
+      <a href="/orders/create" class="btn btn-primary">Create Order</a>
+    </div>
+
+    <form class="form-inline mb-md">
+      <div class="form-group">
+        <select>
+          <option value="">All Status</option>
+          <option value="pending">Pending</option>
+          <option value="processing">Processing</option>
+          <option value="delivered">Delivered</option>
+          <option value="cancelled">Cancelled</option>
+        </select>
+      </div>
+      <button type="button" class="btn btn-secondary">Filter</button>
+    </form>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Order #</th>
+            <th>Customer</th>
+            <th>Phone</th>
+            <th>Items</th>
+            <th>Total</th>
+            <th>Status</th>
+            <th>Date</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+         {{#each orders}}
+            <tr>
+              <td class="products-name">{{order_number}}</td>
+              <td>{{customer_name}}</td>
+              <td>{{customer_phone}}</td>
+              <td>{{item_count}}</td>
+              <td>D{{total_amount}}</td>
+              <td>
+                {{#if (eq status "delivered")}}
+    <span class="badge badge-success">Delivered</span>
+  {{else if (eq status "pending")}}
+    <span class="badge badge-warning">Pending</span>
+  {{else if (eq status "processing")}}
+    <span class="badge badge-info">Processing</span>
+  {{else}}
+    <span class="btn btn-sm btn-danger">Cancelled</span>
+  {{/if}}
+              </td>
+              
+  
+
+              <td>{{order_date}}</td>
+               <td class="table-actions">
+               <a
+                href="/orders/{{_id}}"
+                class="btn btn-sm btn-secondary"
+              >View</a>
+              <a
+                href="/orders/{{_id}}/edit"
+                class="btn btn-sm btn-primary"
+              >Edit</a>
+              <form action="/orders/{{_id}}?_method=DELETE" method="POST" onsubmit="return confirm(`Are you sure you want to delete this order?`);">
+              <button type="submit" class="btn btn-sm btn-danger">Delete</button>
+              </td>
+              </form>
+          </tr>
+          {{/each}}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+ 
+</div>

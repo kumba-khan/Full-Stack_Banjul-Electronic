@@ -1,11 +1,12 @@
 <header class="header">
   <div class="header-left"><h2 class="page-title">Add Product</h2></div>
   <div class="header-right">
-    <span class="user-name">admin@banjulelectronics.com</span>
+    <span class="user-name">{{user.email}}</span>
     <a href="/auth/login" class="btn btn-outline btn-sm">Logout</a>
   </div>
 </header>
 
+{{>actionMessage}}
 <div class="content">
   <div class="card">
     <div class="card-header">
@@ -13,7 +14,7 @@
       <a href="/products" class="btn btn-outline">Back to Products</a>
     </div>
 
-    <form action="#">
+    <form action="/products" method="POST">
       <div class="form-row">
         <div class="form-group">
           <label for="name">Product Name *</label>
@@ -52,10 +53,9 @@
           <label for="category">Category *</label>
           <select id="category" name="category" required>
             <option value="">Select Category</option>
-            <option value="1">TVs & Monitors</option>
-            <option value="2">Mobile Phones</option>
-            <option value="3">Computers</option>
-            <option value="4">Accessories</option>
+            {{#each categories}}
+              <option value="{{_id}}">{{name}}</option>
+            {{/each}}
           </select>
         </div>
         <div class="form-group">
@@ -96,15 +96,11 @@
       </div>
 
       <div class="form-group">
-        <button
-          type="button"
-          class="btn btn-primary"
-          onclick="alert('Product created! (Demo)')"
-        >Create Product</button>
+        <button type="submit" class="btn btn-primary">Create Product</button>
         <a href="/products" class="btn btn-outline">Cancel</a>
       </div>
     </form>
   </div>
 
-  <p class="text-center mt-md"><a href="index.html">← Back to Demo Index</a></p>
+  
 </div>

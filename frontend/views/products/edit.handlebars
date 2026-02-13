@@ -1,54 +1,82 @@
 <header class="header">
   <div class="header-left"><h2 class="page-title">Edit Category</h2></div>
   <div class="header-right">
-    <span class="user-name">admin@banjulelectronics.com</span>
+    <span class="user-name">{{user.email}}</span>
     <a href="/auth/login" class="btn btn-outline btn-sm">Logout</a>
   </div>
 </header>
+{{>actionMessage}}
 
 <div class="content">
-  <div class="card">
-    <div class="card-header">
-      <h2>Edit Category: TVs & Monitors</h2>
-      <a href="/categories" class="btn btn-outline">Back to Categories</a>
-    </div>
+        <div class="card">
+          <div class="card-header">
+            <h2>Edit Product: Samsung 55" Smart TV</h2>
+            <a href="/products" class="btn btn-outline">Back to Product</a>
+          </div>
 
-    <form action="#">
-      <div class="form-group">
-        <label for="name">Category Name *</label>
-        <input
-          type="text"
-          id="name"
-          name="name"
-          required
-          value="TVs & Monitors"
-        />
+          <form action="/products/{{product._id}}?_method=PUT" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Product Name *</label>
+                <input type="text" id="name" name="name" required value="{{product.name}}">
+              </div>
+              <div class="form-group">
+                <label for="sku">SKU *</label>
+                <input type="text" id="sku" name="sku" required value="{{product.sku}}">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="description">Description</label>
+              <textarea id="description" name="description" rows="3">{{product.description}}</textarea>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="category">Category *</label>
+                <select id="category" name="category" required>
+                  <option value="">Select Category</option>
+                  {{#each categories}}
+              <option
+      value="{{_id}}"
+      {{#if (eq _id ../product.category._id)}}selected{{/if}}
+    >
+      {{name}}
+    </option>
+            {{/each}}
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="price">Price (GMD) *</label>
+                <input type="number" id="price" name="price" required min="0" value="{{product.price}}">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="stockQuantity">Stock Quantity *</label>
+                <input type="number" id="stockQuantity" name="stockQuantity" required min="0" value="{{product.stockQuantity}}">
+              </div>
+              <div class="form-group">
+                <label for="lowStockThreshold">Low Stock Threshold</label>
+                <input type="number" id="lowStockThreshold" name="lowStockThreshold" min="0" value="{{product.lowStockThreshold}}">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="status">Status</label>
+              <select id="status" name="status">
+                <option value="active" {{#if (eq product.status "active")}} selected>{{/if}}Active</option>
+                <option value="inactive" {{#if (eq product.status "inactive")}}selected{{/if}}>Inactive</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <button type="submit" class="btn btn-primary">Update Product</button>
+              <a href="/products" class="btn btn-outline">Cancel</a>
+            </div>
+          </form>
+        </div>
+
+      
       </div>
-
-      <div class="form-group">
-        <label for="description">Description</label>
-        <textarea id="description" name="description" rows="3">Television sets
-          and computer monitors of all sizes and brands.</textarea>
-      </div>
-
-      <div class="form-group">
-        <label for="status">Status</label>
-        <select id="status" name="status">
-          <option value="active" selected>Active</option>
-          <option value="inactive">Inactive</option>
-        </select>
-      </div>
-
-      <div class="form-group">
-        <button
-          type="button"
-          class="btn btn-primary"
-          onclick="alert('Category updated! (Demo)')"
-        >Update Category</button>
-        <a href="/categories" class="btn btn-outline">Cancel</a>
-      </div>
-    </form>
-  </div>
-
-  <p class="text-center mt-md"><a href="index.html">← Back to Demo Index</a></p>
-</div>

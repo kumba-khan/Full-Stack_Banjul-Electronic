@@ -1,0 +1,113 @@
+ <header class="header">
+        <div class="header-left"><h2 class="page-title">New Order</h2></div>
+        <div class="header-right">
+    <span class="user-name">{{user.email}}</span>
+          <a href="/auth/login" class="btn btn-outline btn-sm">Logout</a>
+        </div>
+      </header>
+        {{>actionMessage}}
+
+      <div class="content">
+        <div class="card">
+          <div class="card-header">
+            <h2>Create New Order</h2>
+            <a href="/orders" class="btn btn-outline">Back to Orders</a>
+          </div>
+
+          <form action="/orders/create" method="POST" class="card-body">
+            <h3 class="mb-md">Customer Information</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="customerName">Customer Name *</label>
+                <input type="text" id="customerName" name="customerName" required placeholder="Full name">
+              </div>
+              <div class="form-group">
+                <label for="customerPhone">Phone *</label>
+                <input type="text" id="customerPhone" name="customerPhone" required placeholder="Phone number">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="customerEmail">Email</label>
+              <input type="email" id="customerEmail" name="customerEmail" placeholder="customer@email.com">
+            </div>
+
+            <h3 class="mb-md mt-md">Order Items</h3>
+            <div class="order-items">
+              <div class="order-item">
+                <div class="form-group">
+                  <label for="product">Product</label>
+                  <select id="product" name="product[]" required>
+                    <option value="">Select Product</option>
+                    {{#each products}}
+                      <option value="{{_id}}">{{name}} - D {{price}} </option>
+                    {{/each}}
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label>Qty</label>
+                  <input type="number" name="quantity[]" min="1" value="1">
+                </div>
+                <div class="form-group">
+                  <label>Unit Price</label>
+                  <input type="number" name="unitPrice[]" readonly value="0">
+                </div>
+                <div class="form-group">
+                  <label>Subtotal</label>
+                  <input type="number" name="subtotal[]" readonly value="0">
+                </div>
+             
+               <div class="form-group">
+                  <button type="button" class="btn btn-danger btn-sm">Remove</button>
+                </div>
+              </div>
+              {{!-- <div class="order-item">
+                 <div class="form-group">
+                  <label for="product">Product</label>
+                  <select id="product" name="product[]" required>
+                    <option value="">Select Product</option>
+                    {{#each products}}
+                      <option value="{{_id}}">{{name}} - D {{price}} - {{sku}}</option>
+                    {{/each}}
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label>Qty</label>
+                  <input type="number" name="quantity[]" min="1" value="1">
+                </div>
+                <div class="form-group">
+                  <label>Unit Price</label>
+                  <input type="number" name="unitPrice[]" readonly value="0">
+                </div>
+                <div class="form-group">
+                  <label>Subtotal</label>
+                  <input type="number" name="subtotal[]" readonly value="0">
+                </div>
+                <div class="form-group">
+                  <button type="button" class="btn btn-danger btn-sm">Remove</button>
+                </div>
+              </div> --}}
+            </div> 
+               
+            </div>
+
+            <button type="button" class="btn btn-outline mb-md">+ Add Item</button>
+
+            <div class="order-total">
+              Total: D 0
+            </div>
+
+            <div class="form-group mt-md">
+              <label for="notes">Order Notes</label>
+              <textarea id="notes" name="notes" rows="2" placeholder="Any special instructions..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <button type="submit" class="btn btn-primary">Create Order</button>
+              <a href="/orders" class="btn btn-outline">Cancel</a>
+            </div>
+          </form>
+        </div>
+
+        
+      </div>

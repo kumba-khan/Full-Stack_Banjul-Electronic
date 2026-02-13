@@ -1,22 +1,12 @@
 <header class="header">
   <div class="header-left"><h2 class="page-title">Categories</h2></div>
   <div class="header-right">
-    <span class="user-name">admin@banjulelectronics.com</span>
+    <span class="user-name">{{user.email}}</span>
     <a href="/auth/login" class="btn btn-outline btn-sm">Logout</a>
   </div>
 </header>
-{{! Flash messages }}
-{{#if success}}
-  <div class="alert alert-success">
-    {{success}}
-  </div>
-{{/if}}
+{{>actionMessage}}
 
-{{#if error}}
-  <div class="alert alert-danger">
-    {{error}}
-  </div>
-{{/if}}
 
 <div class="content">
   <div class="card">
@@ -31,8 +21,11 @@
           <tr>
             <th>Category Name</th>
             <th>Description</th>
+            <th>Products</th>
+
             <th>Status</th>
             <th>Actions</th>
+
           </tr>
         </thead>
         <tbody>
@@ -42,6 +35,7 @@
             <tr>
               <td><strong>{{name}}</strong></td>
               <td>{{description}}</td>
+              <td>{{productsCount}}</td>
               <td>{{status}}</td>
               <td class="table-actions">
                 <a
@@ -74,5 +68,5 @@
     </div>
   </div>
 
-  <p class="text-center mt-md"><a href="index.html">← Back to Demo Index</a></p>
+ 
 </div>

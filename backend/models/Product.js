@@ -47,14 +47,8 @@ const productSchema = new mongoose.Schema(
 
     status: {
       type: String,
-      enum: ["active", "inactive"],
-      default: "active",
-    },
-
-    createdBy: {
-      type: mongoose.Schema.Types.ObjectId,
-      ref: "User",
-      required: true,
+      enum: ["ok", "Low Stock", "Critical"],
+      default: "ok",
     },
   },
   { timestamps: true },

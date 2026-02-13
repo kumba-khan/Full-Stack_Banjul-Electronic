@@ -1,5 +1,10 @@
 import Category from "../models/Category.js";
 
+// Show create category form
+export const showCreateCategory = (req, res) => {
+  res.render("categories/create");
+};
+
 //Create category
 export const createCategory = async (req, res) => {
   try {
@@ -7,9 +12,9 @@ export const createCategory = async (req, res) => {
 
     await Category.create({
       name,
-      description, // now saved
-      status, // now saved
-      productsCount: 0, // optional: default count
+      description,
+      status,
+      productsCount: 0,
     });
 
     req.flash("success", "Category created successfully");
@@ -24,11 +29,6 @@ export const createCategory = async (req, res) => {
 export const listCategories = async (req, res) => {
   const categories = await Category.find().sort({ createdAt: -1 }).lean();
   res.render("categories/list", { categories });
-};
-
-// Show create category form
-export const showCreateCategory = (req, res) => {
-  res.render("categories/create");
 };
 
 // Show edit category form
@@ -49,12 +49,15 @@ export const showEditCategory = async (req, res) => {
 // Update category
 export const updateCategory = async (req, res) => {
   try {
-    const { name, description, status } = req.body;
+    const { name, description, productsCount, status } = req.body;
     await Category.findByIdAndUpdate(req.params.id, {
       name,
       description,
+      productsCount,
       status,
     });
+    console.log(productsCount);
+
     req.flash("success", "Category updated successfully");
     res.redirect("/categories");
   } catch (err) {

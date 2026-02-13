@@ -1,0 +1,93 @@
+<header class="header">
+  <div class="header-left"><h2 class="page-title">Order ORD-2025-0124</h2></div>
+  <div class="header-right">
+    <span class="user-name">{{user.email}}</span>
+    <a href="/auth/login" class="btn btn-outline btn-sm">Logout</a>
+  </div>
+</header>
+{{>actionMessage}}
+
+<div class="content">
+  <div class="card">
+    <div class="card-header">
+      <h2>Order {{order.order_number}}
+        
+      </h2>
+      <a href="/orders" class="btn btn-outline">Back to Orders</a>
+    </div>
+
+    <div class="order-status mb-md">
+      <span
+        class="badge badge-warning"
+        style="font-size: 1rem; padding: 0.5rem 1rem;"
+      >pending</span>
+      <form style="display: inline-block; margin-left: 1rem;">
+        <select style="padding: 0.25rem;">
+          <option value="pending" {{#if (eq order.status "pending")}}selected{{/if}}>Pending</option>
+          <option value="processing" {{#if (eq order.status "processing")}}selected{{/if}}>Processing</option>
+          <option value="delivered" {{#if (eq order.status "delivered")}}selected{{/if}}>Delivered</option>
+          <option value="cancelled" {{#if (eq order.status "cancelled")}}selected{{/if}}>Cancelled</option>
+        </select>
+        <button
+          type="submit"
+          class="btn btn-sm btn-primary"
+        >Update Status</button>
+      </form>
+    </div>
+
+    <div class="order-details mb-lg">
+      <div class="detail-row">
+        <span class="detail-label">Order Date:</span>
+        <span>{{order_date}}</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-label">Customer:</span>
+        <span>{{order.customer_name}}</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-label">Phone:</span>
+        <span>{{order.customer_phone}}</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-label">Email:</span>
+        <span>{{order.customer_email}}</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-label">Notes:</span>
+        <span>{{order.order_notes}}</span>
+      </div>
+    </div>
+
+    <hr />
+    <h3 class="mb-md mt-md">Order Items</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Unit Price</th>
+          <th>Quantity</th>
+          <th>Subtotal</th>
+        </tr>
+      </thead>
+      <tbody>
+        {{#each order.order_items}}
+        <tr>
+          <td>{{this.product_id.name}}</td>
+          <td>D {{this.unit_price}}</td>
+          <td>{{this.quantity}}</td>
+          <td>D {{this.sub_total}}</td>
+        </tr>
+        {{/each}}
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="3" style="text-align: right;"><strong
+            >Total:</strong></td>
+          <td><strong>D {{total_amount}}</strong></td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+ 
+</div>

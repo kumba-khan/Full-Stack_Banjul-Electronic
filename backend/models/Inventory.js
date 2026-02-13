@@ -1,17 +1,36 @@
 import mongoose from "mongoose";
 
-const InventoryLogSchema = new mongoose.Schema(
-  {
-    product: {
-      type: mongoose.Schema.Types.ObjectId,
-      ref: "Product",
-      required: true,
-    },
-    action: { type: String, enum: ["IN", "OUT", "ADJUST"], default: "ADJUST" },
-    amount: { type: Number, required: true },
-    note: { type: String, default: "" },
+const adjustmentSchema = new mongoose.Schema({
+  product: {
+    type: mongoose.Schema.Types.ObjectId,
+    ref: "Product",
+    required: true,
+    unique: true,
   },
-  { timestamps: true },
-);
 
-export default mongoose.model("InventoryLog", InventoryLogSchema);
+  changeType: {
+    type: String,
+    enum: ["addition", "removal", "adjustment"],
+    required: true,
+  },
+  quantity: {
+    type: Number,
+    required: true,
+  },
+  reason: {
+    type: String,
+    trim: true,
+  },
+
+  low_stock: [
+    {
+      product: {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: "Product",
+        required: true,
+      },
+    },
+  ],
+});
+
+export default mongoose.model("Inventory", adjustmentSchema);

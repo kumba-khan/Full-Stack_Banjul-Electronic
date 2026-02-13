@@ -1,0 +1,61 @@
+        <header class="header">
+          <div class="header-left">
+            <h2 class="page-title">Low Stock Report</h2>
+          </div>
+          <div class="header-right">
+    <span class="user-name">{{user.email}}</span>
+            <a href="/auth/login" class="btn btn-outline btn-sm">Logout</a>
+          </div>
+        </header>
+
+        <div class="content">
+          <div class="card">
+            <div class="card-header">
+              <h2>Low Stock Report</h2>
+              <a href="/products" class="btn btn-outline"
+                >Back to Products</a
+              >
+            </div>
+
+<div class="alert alert-warning">
+  <strong>{{count}} product(s)</strong> are below their low stock threshold.
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Product</th>
+      <th>SKU</th>
+      <th>Category</th>
+      <th>Current Stock</th>
+      <th>Threshold</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+
+  <tbody>
+  {{#each lowStockItems}}
+    <tr>
+      <td>
+        <a href="/products/{{this._id}}">
+          {{this.name}}
+        </a>
+      </td>
+      <td>{{this.sku}}</td>
+      <td>{{this.category.name}}</td>
+      <td>
+        <span class="badge badge-danger">
+          {{this.stockQuantity}}
+        </span>
+      </td>
+      <td>{{this.lowStockThreshold}}</td>
+      <td>
+        <a href="/inventory/adjust" class="btn btn-sm btn-primary">
+          Restock
+        </a>
+      </td>
+    </tr>
+  {{/each}}
+</tbody>
+
+</table>

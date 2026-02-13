@@ -793,3 +793,8 @@ tr:hover {
     grid-template-columns: 1fr;
   }
 }
+
+.products-name {
+  background-color: white;
+  color: #1d4ed8;
+}

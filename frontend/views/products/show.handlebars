@@ -1,0 +1,81 @@
+ <header class="header">
+        <div class="header-left"><h2 class="page-title">{{product.name}}</h2></div>
+        <div class="header-right">
+    <span class="user-name">{{user.email}}</span>
+          <a href="/auth/login" class="btn btn-outline btn-sm">Logout</a>
+        </div>
+      </header>
+{{>actionMessage}}
+
+      <div class="content">
+        <div class="card">
+          <div class="card-header">
+            <h2>{{product.name}}</h2>
+            <div class="flex gap-sm">
+              <a href="/inventory/{{product._id}}/adjust" class="btn btn-primary">Adjust Stock</a>
+              <a href="/products/{{product._id}}/edit" class="btn btn-outline">Edit</a>
+              <a href="/products" class="btn btn-outline">Back</a>
+            </div>
+          </div>
+
+          <div class="product-details mb-lg">
+            <div class="detail-row">
+              <span class="detail-label">SKU:</span>
+              <span>{{product.sku}}</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Category:</span>
+              <span>{{product.category.name}}</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Price:</span>
+              <span><strong>{{product.price}}</strong></span>
+            </div>
+        <div class="detail-row">
+  <span class="detail-label">Stock Quantity:</span>
+ <span>
+            {{product.stockQuantity}}
+          {{#if (lte product.stockQuantity product.lowStockThreshold)}}
+            <span class="badge badge-danger">Low</span>
+          {{else}}
+            <span class="badge badge-success">OK</span>
+          {{/if}}
+            
+        </span>
+
+        
+</div>
+
+              <div class="detail-row">
+        <span class="detail-label">Description:</span>
+        <span>{{product.description}}</span>
+      </div>
+          </div>
+
+ <h3 class="mb-md">Inventory History</h3>
+
+    {{!-- later i’ll loop inventory logs --}}
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Type</th>
+            <th>Quantity</th>
+            <th>Reason</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td colspan="4" class="text-center">
+              Inventory tracking coming soon…
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>         
+
+       
+      </div>

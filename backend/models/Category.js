@@ -14,10 +14,10 @@ const categorySchema = new mongoose.Schema(
       default: "",
     },
 
-    status: {
-      type: String,
-      enum: ["active", "inactive"],
-      default: "active",
+    productsCount: {
+      type: Number,
+      required: true,
+      default: 0,
     },
   },
   { timestamps: true },
